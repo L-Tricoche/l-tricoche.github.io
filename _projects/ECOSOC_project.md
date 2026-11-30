@@ -17,7 +17,7 @@ Although previous research has highlighted the prosocial basis of ProEnvB, we st
 This project builds on ongoing work and recent contributions in the field, including several studies conducted by collaborators involved in the project. 
 
 Main references:
-- <a href="https://osf.io/preprints/psyarxiv/9kspn_v1" target="_blank">https://osf.io/preprints/psyarxiv/9kspn_v1
+- <a href="https://doi.org/10.1016/j.jenvp.2026.103301" target="_blank">https://doi.org/10.1016/j.jenvp.2026.103301
 </a>
 
 - <a href="https://doi.org/10.1038/s41893-020-00658-3" target="_blank">https://doi.org/10.1038/s41893-020-00658-3
