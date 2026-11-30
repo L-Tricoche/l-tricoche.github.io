@@ -111,15 +111,15 @@ cv:
         awarder: Lyon University
 
     Publications:
-      - title: "Choosing others or the environment? Neurocognitive evidence for moral conflict and priority of prosocial over pro-environmental values"
+      - title: "Choosing others or the environment? Neurocognitive evidence for moral conflict and prioritization of prosocial over pro-environmental values in young adults"
         authors:
           - Leslie Tricoche
           - Claus Lamm
           - Damien Brevers
           - Emilie A. Caspar
-        publisher: "PsyArXiv (preprint)"
+        publisher: "Journal of Environmental Psychology"
         releaseDate: 2026
-        url: "https://osf.io/preprints/psyarxiv/9kspn_v1"
+        url: "https://doi.org/10.1016/j.jenvp.2026.103301"
 
       - title: "Contrasting the classic effect of reward on attentional priority maps: Behavioral evidence for an attentional gating of spatially-specific reward signals"
         authors:
@@ -132,9 +132,9 @@ cv:
           - Leonardo Chelazzi
           - Elisa Santandrea
           - Emiliano Macaluso
-        publisher: "PsyArXiv (preprint)"
+        publisher: "Psychological Research"
         releaseDate: 2026
-        url: "https://osf.io/preprints/psyarxiv/zgkj8_v2"
+        url: "https://doi.org/10.1007/s00426-026-02350-1"
 
       - title: "The power of social influence on (non-)moral decision-making and its resistance: A scoping review of behavioral effects and neural mechanisms"
         authors:
@@ -232,7 +232,7 @@ cv:
         url: "https://doi.org/10.3389/fnbeh.2019.00280"
 
     Certificates:
-      - name: (Re-)Certification of first aid actions (at work)
+      - name: (Re-)Certification of first aid responder (SST) and first aid responder in mental health (PSSM) (at work)
         date: 2026
         issuer: Bordeaux, France
         icon: fa-solid fa-bahai
